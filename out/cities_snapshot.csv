@@ -1,0 +1,85 @@
+slug,name_de,state,ags,wikidata_qid,lat,lon,coverage,air_uba_no2,air_uba_pm10,air_uba_pm25,base_area_km2,base_population,traffic_roadworks_count,weather_condition,weather_humidity,weather_temperature_c
+berlin,Berlin,BE,11000000,Q64,52.52,13.405,full,,,,891.12,3782202,71,dry,56.0,28.0
+hamburg,Hamburg,HH,02000000,Q1055,53.5511,9.9937,full,,,,755.09,1910160,69,dry,63.0,25.3
+muenchen,München,BY,09162000,Q1726,48.1374,11.5755,full,,18.0,24.0,310.71,1510378,61,dry,43.0,28.4
+koeln,Köln,NW,05315000,Q365,50.9375,6.9603,full,,,,405.01,1087353,96,dry,48.0,31.6
+frankfurt-am-main,Frankfurt am Main,HE,06412000,Q1794,50.1109,8.6821,full,,,,248.31,775790,,dry,30.0,31.1
+stuttgart,Stuttgart,BW,08111000,Q1022,48.7758,9.1829,full,,,24.0,207.35,633484,,dry,35.0,31.2
+duesseldorf,Düsseldorf,NW,05111000,Q1718,51.2277,6.7735,full,,,,217.41,631217,,dry,47.0,30.4
+leipzig,Leipzig,SN,14713000,Q2079,51.3397,12.3731,full,65.0,12.0,19.0,297.8,619879,,dry,41.0,29.8
+dortmund,Dortmund,NW,05913000,Q1295,51.5136,7.4653,full,,,,280.71,595471,,dry,47.0,30.8
+essen,Essen,NW,05113000,Q2066,51.4556,7.0116,full,,14.0,17.0,210.34,586608,,dry,50.0,29.2
+bremen,Bremen,HB,04011000,Q24879,53.0793,8.8017,full,83.0,11.0,6.0,317.88,577026,,dry,58.0,27.1
+dresden,Dresden,SN,14612000,Q1731,51.0504,13.7373,full,,,,328.48,566222,,dry,45.0,28.9
+hannover,Hannover,NI,03241001,Q1715,52.3759,9.732,full,,,,204.15,548186,,dry,53.0,28.7
+nuernberg,Nürnberg,BY,09564000,Q2090,49.4521,11.0767,full,,,,186.45,526091,,dry,37.0,30.6
+duisburg,Duisburg,NW,05112000,Q2100,51.4344,6.7623,full,,,,232.8,503707,,dry,50.0,30.3
+bochum,Bochum,NW,05911000,Q2103,51.4818,7.2162,full,,,,145.66,366385,,dry,50.0,29.1
+wuppertal,Wuppertal,NW,05124000,Q2107,51.2562,7.1508,full,,13.0,26.0,168.39,358938,,dry,62.0,28.1
+bielefeld,Bielefeld,NW,05711000,Q2112,52.0302,8.5325,full,,,,258.82,338410,,dry,54.0,28.9
+bonn,Bonn,NW,05314000,Q586,50.7374,7.0982,full,,,,141.06,335789,,dry,51.0,29.7
+muenster,Münster,NW,05515000,Q2742,51.9607,7.6261,full,,,,303.28,322904,,dry,49.0,29.8
+wiesbaden,Wiesbaden,HE,06414000,Q1721,50.0826,8.24,full,,,,203.93,285522,,dry,47.0,28.5
+kiel,Kiel,SH,01002000,Q1707,54.3233,10.1228,full,,,,118.65,248873,,dry,64.0,23.5
+mainz,Mainz,RP,07315000,Q1720,49.9929,8.2473,full,,,,97.73,222889,,dry,38.0,31.4
+magdeburg,Magdeburg,ST,15003000,Q1733,52.1205,11.6276,full,,13.0,34.0,201.01,240114,,dry,50.0,29.8
+erfurt,Erfurt,TH,16051000,Q1729,50.9787,11.0328,full,75.0,9.0,6.0,269.91,215199,,dry,38.0,29.2
+potsdam,Potsdam,BB,12054000,Q1711,52.3906,13.0645,full,,,,188.26,187119,,dry,56.0,27.5
+saarbruecken,Saarbrücken,SL,10041100,Q1724,49.2402,6.9969,full,108.0,16.0,6.0,167.52,183509,,dry,35.0,32.5
+schwerin,Schwerin,MV,13004000,Q1709,53.6355,11.4012,full,,,,130.52,98733,,dry,59.0,26.2
+aachen,Aachen,NW,05334002,Q1017,50.7762,6.0838,auto,,,,160.85,252769,,dry,50.0,30.5
+augsburg,Augsburg,BY,09761000,Q2749,48.3689,10.8978,auto,,20.0,26.0,146.87,303150,,dry,44.0,28.4
+bergisch-gladbach,Bergisch Gladbach,NW,05378004,Q3117,50.9917,7.1367,auto,,,,83.09,112660,,dry,45.0,29.2
+bottrop,Bottrop,NW,05512000,Q3069,51.5232,6.9253,auto,,,,100.61,118705,,dry,50.0,29.2
+braunschweig,Braunschweig,NI,03101000,Q2773,52.2692,10.5211,auto,,,,192.7,252066,,dry,52.0,29.1
+bremerhaven,Bremerhaven,HB,04012000,Q2706,53.55,8.5833,auto,,,,93.66,114677,,dry,68.0,23.1
+chemnitz,Chemnitz,SN,14511000,Q2795,50.8333,12.9167,auto,,,,221.05,250681,,dry,48.0,27.1
+cottbus,Cottbus,BB,12052000,Q3214,51.7608,14.3319,auto,,,,165.63,100010,,dry,44.0,28.9
+darmstadt,Darmstadt,HE,06411000,Q2973,49.8667,8.65,auto,,,,122.07,164792,,dry,37.0,30.4
+erlangen,Erlangen,BY,09562000,Q3126,49.5925,11.005,auto,,,,76.96,117806,,dry,38.0,30.8
+freiburg-im-breisgau,Freiburg im Breisgau,BW,08311000,Q2833,47.995,7.85,auto,,,,153.04,237244,,dry,35.0,31.9
+fuerth,Fürth,BY,09563000,Q3075,49.4783,10.9903,auto,,10.0,,63.35,132032,,dry,37.0,30.6
+gelsenkirchen,Gelsenkirchen,NW,05513000,Q2765,51.5103,7.0942,auto,,15.0,48.0,104.94,265885,,dry,50.0,29.1
+goettingen,Göttingen,NI,03159016,Q3033,51.5339,9.9356,auto,,,,116.93,120261,,dry,50.0,29.6
+guetersloh,Gütersloh,NW,05754008,Q3771,51.9,8.3833,auto,,,,112.02,102464,,dry,54.0,28.9
+hagen,Hagen,NW,05914000,Q2871,51.3594,7.475,auto,,,,160.45,190490,,dry,47.0,28.8
+halle-saale,Halle (Saale),ST,15002000,Q2814,51.4828,11.9697,auto,,,,135.03,242172,,dry,41.0,29.6
+hamm,Hamm,NW,05915000,Q2880,51.6814,7.8192,auto,,,,226.43,180761,,dry,48.0,30.8
+hanau,Hanau,HE,06435014,Q3802,50.1328,8.9169,auto,138.0,9.0,6.0,76.47,103184,,dry,27.0,32.9
+heidelberg,Heidelberg,BW,08221000,Q2966,49.4122,8.71,auto,,,,108.89,162960,,dry,36.0,32.0
+heilbronn,Heilbronn,BW,08121000,Q715,49.1404,9.218,auto,,,,99.89,130093,,dry,37.0,31.4
+herne,Herne,NW,05916000,Q2904,51.5426,7.219,auto,,,,51.42,157896,,dry,50.0,29.1
+hildesheim,Hildesheim,NI,03254021,Q3185,52.15,9.95,auto,,11.0,33.0,92.29,102325,,dry,49.0,29.3
+ingolstadt,Ingolstadt,BY,09161000,Q3004,48.7631,11.425,auto,,,,133.35,142308,,dry,56.0,26.8
+jena,Jena,TH,16053000,Q3150,50.9272,11.5864,auto,,,,114.76,109353,,dry,44.0,29.4
+kaiserslautern,Kaiserslautern,RP,07312000,Q3758,49.4447,7.7689,auto,102.0,1.0,7.0,139.7,101486,,dry,28.0,32.4
+karlsruhe,Karlsruhe,BW,08212000,Q1040,49.0167,8.4,auto,,17.0,22.0,173.42,309964,,dry,25.0,33.3
+kassel,Kassel,HE,06611000,Q2865,51.3158,9.4979,auto,,16.0,32.0,106.78,204687,,dry,52.0,28.1
+koblenz,Koblenz,RP,07111000,Q3104,50.3597,7.5978,auto,,,,105.25,115298,,dry,30.0,32.5
+krefeld,Krefeld,NW,05114000,Q2805,51.3333,6.5667,auto,,,,137.77,228550,,dry,49.0,31.9
+leverkusen,Leverkusen,NW,05316000,Q2938,51.0333,6.9833,auto,110.0,10.0,6.0,78.87,175300,,dry,45.0,28.1
+ludwigshafen-am-rhein,Ludwigshafen am Rhein,RP,07314000,Q2910,49.4811,8.4353,auto,,,,77.43,176110,,dry,36.0,32.0
+luebeck,Lübeck,SH,01003000,Q2843,53.8697,10.6864,auto,,,,214.21,219044,,dry,60.0,25.6
+mannheim,Mannheim,BW,08222000,Q2119,49.4878,8.4661,auto,,18.0,39.0,144.97,316877,,dry,36.0,32.0
+moenchengladbach,Mönchengladbach,NW,05116000,Q2758,51.2,6.4333,auto,,,,170.47,268943,,dry,64.0,30.1
+moers,Moers,NW,05170024,Q3132,51.4592,6.6197,auto,,,,67.68,105606,,dry,50.0,30.3
+muelheim-an-der-ruhr,Mülheim an der Ruhr,NW,05117000,Q2899,51.4275,6.8825,auto,,,,91.28,173255,,dry,50.0,29.2
+neuss,Neuss,NW,05162024,Q2948,51.2003,6.6939,auto,,,,99.52,155163,,dry,47.0,30.4
+oberhausen,Oberhausen,NW,05119000,Q2838,51.4699,6.8514,auto,,15.0,38.0,77.09,211099,,dry,50.0,29.2
+offenbach-am-main,Offenbach am Main,HE,06413000,Q3042,50.1,8.7667,auto,,,,44.88,135490,,dry,28.0,32.3
+oldenburg,Oldenburg,NI,03403000,Q2936,53.1439,8.2139,auto,,12.0,31.0,103.09,174629,,dry,54.0,28.0
+osnabrueck,Osnabrück,NI,03404000,Q2916,52.2789,8.0431,auto,,,,119.8,166960,,dry,65.0,28.6
+paderborn,Paderborn,NW,05774032,Q2971,51.7167,8.7667,auto,,,,179.59,155749,,dry,56.0,28.5
+pforzheim,Pforzheim,BW,08231000,Q3046,48.8909,8.703,auto,,,,98.07,128992,,dry,44.0,29.9
+recklinghausen,Recklinghausen,NW,05562032,Q3050,51.6167,7.2,auto,,,,66.5,111693,,dry,50.0,29.1
+regensburg,Regensburg,BY,09362000,Q2978,49.0167,12.0833,auto,,14.0,25.0,80.85,159465,,dry,43.0,29.1
+remscheid,Remscheid,NW,05120000,Q3097,51.1799,7.1944,auto,,,,74.52,112970,,dry,62.0,28.1
+reutlingen,Reutlingen,BW,08415061,Q3085,48.4833,9.2167,auto,,12.0,30.0,87.04,118528,,dry,38.0,31.1
+rostock,Rostock,MV,13003000,Q2861,54.0833,12.1333,auto,,,,181.36,210795,,dry,62.0,22.7
+salzgitter,Salzgitter,NI,03102000,Q3200,52.1503,10.3593,auto,,,,224.49,105039,,dry,52.0,29.1
+siegen,Siegen,NW,05970040,Q3167,50.8756,8.0167,auto,,,,114.69,102114,,dry,48.0,26.4
+solingen,Solingen,NW,05122000,Q2942,51.1719,7.0847,auto,,,,89.54,161545,,dry,62.0,28.1
+trier,Trier,RP,07211000,Q3138,49.7557,6.6394,auto,,13.0,10.0,117.07,112737,,dry,33.0,32.1
+ulm,Ulm,BW,08421000,Q3012,48.3986,9.9911,auto,,,,118.68,129942,,dry,39.0,28.4
+wolfsburg,Wolfsburg,NI,03103000,Q3014,52.4231,10.7872,auto,,,,204.61,127256,,dry,54.0,29.1
+wuerzburg,Würzburg,BY,09663000,Q2999,49.7944,9.9294,auto,,,,87.66,132215,,dry,32.0,31.5

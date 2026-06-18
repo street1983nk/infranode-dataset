@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "InfraNode German Cities Snapshot"
+message: "Wenn Sie diesen Datensatz verwenden, zitieren Sie ihn bitte wie folgt."
+type: dataset
+authors:
+  - family-names: Cherif
+    given-names: Khaled
+date-released: "2026-06-18"
+url: "https://infranode.dev"
+abstract: >-
+  Reproduzierbarer Querschnitt offener Infrastruktur- und Umweltdaten fuer
+  deutsche Staedte (Stammdaten, Wetter, Luftqualitaet, Baustellen), abgerufen
+  aus der InfraNode-API. Nur offene Lizenzen (CC0, GeoNutzV, dl-de/by-2-0).
+keywords:
+  - open data
+  - germany
+  - cities
+  - air quality
+  - weather

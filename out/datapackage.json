@@ -1,0 +1,112 @@
+{
+  "name": "infranode-german-cities-snapshot",
+  "title": "InfraNode German Cities Snapshot",
+  "description": "Querschnitt offener Infrastruktur-/Umweltdaten fuer deutsche Staedte, abgerufen aus der InfraNode-API am 2026-06-18T18:57:29Z. Nur offene Lizenzen.",
+  "created": "2026-06-18T18:57:29Z",
+  "homepage": "https://infranode.dev",
+  "licenses": [
+    {
+      "name": "mixed-open",
+      "title": "Siehe LICENSES.md (cc0, geonutzv, dl-de/by-2-0)"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cities_snapshot",
+      "path": "cities_snapshot.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "rowCount": 84,
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "name_de",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "state",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "ags",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "wikidata_qid",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "lat",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "lon",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "coverage",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "air_uba_no2",
+            "source": "uba",
+            "license": "dl_de_by_2_0"
+          },
+          {
+            "name": "air_uba_pm10",
+            "source": "uba",
+            "license": "dl_de_by_2_0"
+          },
+          {
+            "name": "air_uba_pm25",
+            "source": "uba",
+            "license": "dl_de_by_2_0"
+          },
+          {
+            "name": "base_area_km2",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "base_population",
+            "source": "wikidata",
+            "license": "cc0"
+          },
+          {
+            "name": "traffic_roadworks_count",
+            "source": "autobahn",
+            "license": "dl_de_by_2_0"
+          },
+          {
+            "name": "weather_condition",
+            "source": "dwd",
+            "license": "geonutzv"
+          },
+          {
+            "name": "weather_humidity",
+            "source": "dwd",
+            "license": "geonutzv"
+          },
+          {
+            "name": "weather_temperature_c",
+            "source": "dwd",
+            "license": "geonutzv"
+          }
+        ]
+      }
+    }
+  ]
+}
