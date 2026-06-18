@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 uv.lock
 .claude-active
+data/collect.log
+run_timeseries.bat
