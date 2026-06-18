@@ -53,8 +53,8 @@ Dieser Datensatz kombiniert offene Datenquellen. Jede Spalte ist in `datapackage
 
 ## Namensnennung (Pflicht)
 - Deutscher Wetterdienst (DWD), GeoNutzV - Wetter
-- Umweltbundesamt (UBA), Datenlizenz Deutschland Namensnennung 2.0 - Luftqualitaet
-- Bundesanstalt fuer Strassenwesen / Autobahn GmbH, dl-de/by-2-0 - Baustellen
+- Umweltbundesamt (UBA), Datenlizenz Deutschland Namensnennung 2.0 - Luftqualität
+- Bundesanstalt für Straßenwesen / Autobahn GmbH, dl-de/by-2-0 - Baustellen
 - Wikidata, CC0 - Stammdaten
 
 Quellen mit unklarer Lizenz (OpenAQ) oder Share-Alike (OpenStreetMap/ODbL) wurden in diesem Datensatz bewusst ausgelassen.

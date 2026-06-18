@@ -8,8 +8,8 @@ authors:
 date-released: "2026-06-18"
 url: "https://infranode.dev"
 abstract: >-
-  Reproduzierbarer Querschnitt offener Infrastruktur- und Umweltdaten fuer
-  deutsche Staedte (Stammdaten, Wetter, Luftqualitaet, Baustellen), abgerufen
+  Reproduzierbarer Querschnitt offener Infrastruktur- und Umweltdaten für
+  deutsche Städte (Stammdaten, Wetter, Luftqualität, Baustellen), abgerufen
   aus der InfraNode-API. Nur offene Lizenzen (CC0, GeoNutzV, dl-de/by-2-0).
 keywords:
   - open data

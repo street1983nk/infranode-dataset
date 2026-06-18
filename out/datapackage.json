@@ -1,8 +1,8 @@
 {
   "name": "infranode-german-cities-snapshot",
   "title": "InfraNode German Cities Snapshot",
-  "description": "Querschnitt offener Infrastruktur-/Umweltdaten fuer deutsche Staedte, abgerufen aus der InfraNode-API am 2026-06-18T18:57:29Z. Nur offene Lizenzen.",
-  "created": "2026-06-18T18:57:29Z",
+  "description": "Querschnitt offener Infrastruktur-/Umweltdaten für deutsche Städte, abgerufen aus der InfraNode-API am 2026-06-18T19:05:21Z. Nur offene Lizenzen.",
+  "created": "2026-06-18T19:05:21Z",
   "homepage": "https://infranode.dev",
   "licenses": [
     {

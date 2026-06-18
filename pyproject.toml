@@ -1,7 +1,7 @@
 [project]
 name = "infranode-cities-snapshot"
 version = "0.1.0"
-description = "Reproduzierbarer Open-Data-Snapshot deutscher Staedte aus der InfraNode-API (nur offene Lizenzen)."
+description = "Reproduzierbarer Open-Data-Snapshot deutscher Städte aus der InfraNode-API (nur offene Lizenzen)."
 requires-python = ">=3.11"
 dependencies = [
     "requests>=2.32",

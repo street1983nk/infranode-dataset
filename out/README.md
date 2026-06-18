@@ -1,10 +1,10 @@
 # InfraNode German Cities Snapshot
 
-Reproduzierbarer Querschnitt offener Daten fuer **84 deutsche Staedte**,
-abgerufen aus der [InfraNode-API](https://infranode.dev) am **2026-06-18T18:57:29Z**.
+Reproduzierbarer Querschnitt offener Daten für **84 deutsche Städte**,
+abgerufen aus der [InfraNode-API](https://infranode.dev) am **2026-06-18T19:05:21Z**.
 
-Eine Zeile je Stadt. Es wurden ausschliesslich Quellen mit offener Lizenz
-(CC0, GeoNutzV, dl-de/by-2-0) uebernommen. Details in `LICENSES.md`.
+Eine Zeile je Stadt. Es wurden ausschließlich Quellen mit offener Lizenz
+(CC0, GeoNutzV, dl-de/by-2-0) übernommen. Details in `LICENSES.md`.
 
 ## Dateien
 - `cities_snapshot.csv` / `cities_snapshot.parquet` - die Daten

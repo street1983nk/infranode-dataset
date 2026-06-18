@@ -1,8 +1,8 @@
-"""Sammelt einen reproduzierbaren Open-Data-Snapshot deutscher Staedte aus der
-oeffentlichen InfraNode-API (https://infranode.dev).
+"""Sammelt einen reproduzierbaren Open-Data-Snapshot deutscher Städte aus der
+öffentlichen InfraNode-API (https://infranode.dev).
 
 Datensatz A: Querschnitt zu einem Zeitpunkt, eine Zeile je Stadt. Es werden NUR
-Felder aus Quellen mit klar offener Lizenz uebernommen (cc0, geonutzv,
+Felder aus Quellen mit klar offener Lizenz übernommen (cc0, geonutzv,
 dl_de_by_2_0, cc-by*). Quellen mit unklarer (openaq) oder Share-Alike-Lizenz
 (OSM/odbl) werden bewusst ausgelassen, damit der Datensatz ohne rechtliche
 Stolpersteine auf Zenodo/Hugging Face nachnutzbar ist.
@@ -16,8 +16,8 @@ Pro Lauf entstehen:
   out/README.md
 
 Aufruf:
-  uv run python collect.py                # alle Staedte
-  uv run python collect.py --limit 5      # Test mit 5 Staedten
+  uv run python collect.py                # alle Städte
+  uv run python collect.py --limit 5      # Test mit 5 Städten
 """
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ import requests
 BASE = "https://infranode.dev/api/v1"
 OUT = Path(__file__).parent / "out"
 
-# Lizenzen, die fuer Datensatz A als offen + redistributierbar gelten.
+# Lizenzen, die für Datensatz A als offen + redistributierbar gelten.
 # openaq=unknown und overpass/OSM=odbl (Share-Alike) sind bewusst NICHT dabei.
 ALLOWED_LICENSES = {
     "cc0",
@@ -45,8 +45,8 @@ ALLOWED_LICENSES = {
     "cc-by-2.0",
 }
 
-# Endpunkte fuer Datensatz A. Je Endpunkt: welche skalaren payload-Felder
-# uebernommen werden und welche Listen-Felder als *_count gezaehlt werden.
+# Endpunkte für Datensatz A. Je Endpunkt: welche skalaren payload-Felder
+# übernommen werden und welche Listen-Felder als *_count gezählt werden.
 ENDPOINTS = [
     {"path": "base", "scalars": ["population", "area_km2"], "counts": []},
     {"path": "weather", "scalars": ["temperature_c", "humidity", "wind_speed", "condition"], "counts": []},
@@ -58,7 +58,7 @@ TIMEOUT = 20
 
 
 def get(session: requests.Session, url: str) -> dict | None:
-    """GET mit kleinem Retry. Gibt das 'data'-Objekt zurueck oder None."""
+    """GET mit kleinem Retry. Gibt das 'data'-Objekt zurück oder None."""
     for attempt in range(3):
         try:
             r = session.get(url, timeout=TIMEOUT)
@@ -128,7 +128,7 @@ def collect_row(session: requests.Session, city: dict) -> tuple[dict, dict]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=0, help="nur N Staedte (Test)")
+    ap.add_argument("--limit", type=int, default=0, help="nur N Städte (Test)")
     args = ap.parse_args()
 
     OUT.mkdir(exist_ok=True)
@@ -160,7 +160,7 @@ def main() -> None:
     _write_licenses(sources)
     _write_citation(snapshot_utc)
     _write_readme(snapshot_utc, len(rows), columns, prov_all)
-    print(f"\nFertig: {len(rows)} Staedte, {len(columns)} Spalten -> {OUT}", file=sys.stderr)
+    print(f"\nFertig: {len(rows)} Städte, {len(columns)} Spalten -> {OUT}", file=sys.stderr)
 
 
 def _write_csv(rows: list[dict], columns: list[str]) -> None:
@@ -175,7 +175,7 @@ def _write_parquet(rows: list[dict], columns: list[str]) -> None:
     try:
         import pandas as pd
     except ImportError:
-        print("pandas fehlt - Parquet uebersprungen.", file=sys.stderr)
+        print("pandas fehlt - Parquet übersprungen.", file=sys.stderr)
         return
     df = pd.DataFrame([{c: r.get(c) for c in columns} for r in rows], columns=columns)
     df.to_parquet(OUT / "cities_snapshot.parquet", index=False)
@@ -190,7 +190,7 @@ def _write_datapackage(columns, prov, snapshot_utc, n_rows) -> None:
         "name": "infranode-german-cities-snapshot",
         "title": "InfraNode German Cities Snapshot",
         "description": (
-            "Querschnitt offener Infrastruktur-/Umweltdaten fuer deutsche Staedte, "
+            "Querschnitt offener Infrastruktur-/Umweltdaten für deutsche Städte, "
             f"abgerufen aus der InfraNode-API am {snapshot_utc}. Nur offene Lizenzen."
         ),
         "created": snapshot_utc,
@@ -230,8 +230,8 @@ def _write_licenses(sources: list[dict]) -> None:
         "",
         "## Namensnennung (Pflicht)",
         "- Deutscher Wetterdienst (DWD), GeoNutzV - Wetter",
-        "- Umweltbundesamt (UBA), Datenlizenz Deutschland Namensnennung 2.0 - Luftqualitaet",
-        "- Bundesanstalt fuer Strassenwesen / Autobahn GmbH, dl-de/by-2-0 - Baustellen",
+        "- Umweltbundesamt (UBA), Datenlizenz Deutschland Namensnennung 2.0 - Luftqualität",
+        "- Bundesanstalt für Straßenwesen / Autobahn GmbH, dl-de/by-2-0 - Baustellen",
         "- Wikidata, CC0 - Stammdaten",
         "",
         "Quellen mit unklarer Lizenz (OpenAQ) oder Share-Alike (OpenStreetMap/ODbL) "
@@ -251,8 +251,8 @@ authors:
 date-released: "{snapshot_utc[:10]}"
 url: "https://infranode.dev"
 abstract: >-
-  Reproduzierbarer Querschnitt offener Infrastruktur- und Umweltdaten fuer
-  deutsche Staedte (Stammdaten, Wetter, Luftqualitaet, Baustellen), abgerufen
+  Reproduzierbarer Querschnitt offener Infrastruktur- und Umweltdaten für
+  deutsche Städte (Stammdaten, Wetter, Luftqualität, Baustellen), abgerufen
   aus der InfraNode-API. Nur offene Lizenzen (CC0, GeoNutzV, dl-de/by-2-0).
 keywords:
   - open data
@@ -271,11 +271,11 @@ def _write_readme(snapshot_utc, n_rows, columns, prov) -> None:
     )
     txt = f"""# InfraNode German Cities Snapshot
 
-Reproduzierbarer Querschnitt offener Daten fuer **{n_rows} deutsche Staedte**,
+Reproduzierbarer Querschnitt offener Daten für **{n_rows} deutsche Städte**,
 abgerufen aus der [InfraNode-API](https://infranode.dev) am **{snapshot_utc}**.
 
-Eine Zeile je Stadt. Es wurden ausschliesslich Quellen mit offener Lizenz
-(CC0, GeoNutzV, dl-de/by-2-0) uebernommen. Details in `LICENSES.md`.
+Eine Zeile je Stadt. Es wurden ausschließlich Quellen mit offener Lizenz
+(CC0, GeoNutzV, dl-de/by-2-0) übernommen. Details in `LICENSES.md`.
 
 ## Dateien
 - `cities_snapshot.csv` / `cities_snapshot.parquet` - die Daten
