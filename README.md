@@ -1,5 +1,7 @@
 # InfraNode German Cities Open-Data Snapshot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20752355.svg)](https://doi.org/10.5281/zenodo.20752355)
+
 Reproduzierbare, offen lizenzierte Datensätze über deutsche Städte, erzeugt aus
 der öffentlichen [InfraNode-API](https://infranode.dev).
 
