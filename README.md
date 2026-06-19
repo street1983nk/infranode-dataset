@@ -11,6 +11,18 @@ Datenlizenz Deutschland Namensnennung 2.0). Quellen mit unklarer Lizenz
 (OpenAQ) oder Share-Alike (OpenStreetMap/ODbL) sind bewusst ausgeschlossen,
 damit der Datensatz ohne rechtliche Stolpersteine nachnutzbar ist.
 
+## Beispiele & Feldreferenz
+
+Im Ordner [`examples/`](examples/) liegen Einstiegshilfen für die zugrunde
+liegende [InfraNode-API](https://infranode.dev):
+
+| Datei | Inhalt |
+| --- | --- |
+| [`examples/infranode_pandas_intro.ipynb`](examples/infranode_pandas_intro.ipynb) | pandas-Tutorial: Envelope, eine Stadt abfragen, Querschnitt über alle Städte, mehrere Endpunkte joinen, Attribution mitführen |
+| [`examples/DATA-DICTIONARY.md`](examples/DATA-DICTIONARY.md) | Feldreferenz aller Stadt-Endpunkte (`data.payload`-Struktur je Endpunkt, Quelle, Lizenz) |
+
+Die API ist schlüssellos (kein API-Key), Rate-Limit 300 Requests/Minute pro IP.
+
 ## Erzeugen
 
 ```bash
